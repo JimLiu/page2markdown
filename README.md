@@ -2,6 +2,9 @@
 
 将当前网页的标题、链接与正文内容提取并转换为 Markdown，在弹窗中预览并一键复制。
 
+<img width="2400" height="1962" alt="image" src="https://github.com/user-attachments/assets/4583323e-ef53-49a3-9d82-1436f6c12e81" />
+
+
 ## 功能
 
 - 抓取：标题、Source URL、正文（Readability 提取主体 + Turndown 转 Markdown）
